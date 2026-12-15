@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Weller — RF & Electronics Engineer</title>
+  <meta name="description" content="Personal portfolio of William Weller, Electronic and Electrical Engineer focused on RF systems, antennas, and terahertz active optics.">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --text: #1a1a1a;
+      --muted: #555;
+      --accent: #0a5fff;
+      --accent-hover: #0047cc;
+      --card: #ffffff;
+      --border: #e5e5e5;
+      --shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 1.05rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+    header {
+      position: sticky; top: 0; background: rgba(250,250,250,0.92);
+      backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
+      z-index: 100; padding: 1rem 0;
+    }
+    nav {
+      max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .logo { font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 1.75rem; }
+    .nav-links a { color: var(--text); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    main { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+    section { margin: 5rem 0; }
+    h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 1rem; }
+    h2 { font-size: 2rem; margin-bottom: 1.5rem; letter-spacing: -0.02em; }
+    h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+    .hero { padding: 6rem 0 4rem; }
+    .subtitle { font-size: 1.35rem; color: var(--muted); margin-bottom: 1.5rem; max-width: 620px; }
+    .cta { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+    .btn {
+      display: inline-block; padding: 0.75rem 1.5rem; border-radius: 8px;
+      font-weight: 600; transition: all 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: white; }
+    .btn-primary:hover { background: var(--accent-hover); text-decoration: none; }
+    .btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+    .projects-grid, .skills-grid {
+      display: grid; gap: 1.5rem;
+    }
+    .projects-grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+    .skills-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.5rem; box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .tag { display: inline-block; background: #f0f4ff; color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.85rem; margin: 0.25rem 0.25rem 0 0; }
+    .project-links { margin-top: 1rem; font-size: 0.95rem; }
+    .experience-item { margin-bottom: 2rem; padding-left: 1rem; border-left: 3px solid var(--accent); }
+    footer { text-align: center; padding: 3rem 1rem; color: var(--muted); border-top: 1px solid var(--border); margin-top: 4rem; }
+    @media (max-width: 640px) {
+      .nav-links { gap: 1rem; font-size: 0.95rem; }
+      .hero { padding: 4rem 0 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">William Weller</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>William Weller</h1>
+      <p class="subtitle">Electronic &amp; Electrical Engineer working on RF systems, antennas, and terahertz active optics.</p>
+      <p>Currently focused on low-level RF and control systems. MEng student at the University of Leeds, with hands-on experience in antenna design, THz beam stabilisation, and power electronics.</p>
+      <div class="cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://github.com/m0xwi" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I’m an Electronic and Electrical Engineering student (MEng, University of Leeds) with a strong interest in RF systems, antennas, terahertz technology, and embedded control. I enjoy taking projects from first-principles design through to measurement and iteration.</p>
+      <p style="margin-top:1rem;">Recent work includes closed-loop active optics for ultrafast THz beams and a 2.2&nbsp;GHz microstrip patch antenna array. I also hold an amateur radio licence (MOXWI) and am interested in space communications and high-energy physics instrumentation.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Active Beam Stabilisation for Ultrafast THz</h3>
+          <p>Closed-loop control system for ultrafast terahertz laser pulses using vision tracking and actuator control. Developed during a research internship at the University of Leeds / Henry Royce Institute.</p>
+          <div class="project-links">
+            <span class="tag">Python</span>
+            <span class="tag">Control Systems</span>
+            <span class="tag">THz</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>2.2 GHz 4×4 Microstrip Patch Antenna Array</h3>
+          <p>Designed, fabricated and measured an S-band phased array. Characterised S11, beamwidth, gain and radiation efficiency. Suitable for LEO satellite communications.</p>
+          <div class="project-links">
+            <a href="https://m0xwi.github.io/files/AntennaProjectPaper.pdf" target="_blank" rel="noopener">Paper</a> · 
+            <a href="https://m0xwi.github.io/files/AntennaProjectSlides.pptx" target="_blank" rel="noopener">Slides</a>
+            <div style="margin-top:0.5rem;">
+              <span class="tag">RF Design</span>
+              <span class="tag">CST / AWR</span>
+              <span class="tag">VNA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Power Electronics &amp; MPPT</h3>
+          <p>Work on DC-DC converters, maximum power point tracking, and GaN-based designs. Includes KiCad layout and LTspice simulation of analogue circuits and filters.</p>
+          <div>
+            <span class="tag">KiCad</span>
+            <span class="tag">LTspice</span>
+            <span class="tag">GaN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="card"><strong>RF &amp; Antennas</strong><br>Microstrip, phased arrays, VNA measurements, S-parameters</div>
+        <div class="card"><strong>Simulation</strong><br>CST Studio, AWR Microwave, LTspice</div>
+        <div class="card"><strong>Electronics</strong><br>KiCad, power electronics, analogue filters, mixers</div>
+        <div class="card"><strong>Control &amp; DSP</strong><br>Closed-loop control, FPGA interest, Python instrumentation</div>
+        <div class="card"><strong>Programming</strong><br>Python, Rust (embedded/space), LaTeX</div>
+        <div class="card"><strong>Other</strong><br>Amateur radio (MOXWI), Git, technical writing</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience &amp; Education</h2>
+      <div class="experience-item">
+        <h3>Technical Studentship — CERN</h3>
+        <p><strong>2026 – present</strong> · Low-level RF / control systems (Geneva area)</p>
+      </div>
+      <div class="experience-item">
+        <h3>Research Internship — University of Leeds / Henry Royce</h3>
+        <p><strong>2026</strong> · Active Optics Control for Ultrafast Terahertz Measurements</p>
+      </div>
+      <div class="experience-item">
+        <h3>MEng Electronic and Electrical Engineering</h3>
+        <p><strong>University of Leeds</strong> · Expected 2026 (Industrial Placement Year)</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to opportunities in RF engineering, instrumentation, and related fields.</p>
+      <div style="margin-top:1.5rem; display:flex; gap:1.5rem; flex-wrap:wrap;">
+        <a href="https://github.com/m0xwi" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/m0xwi42" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.linkedin.com/in/william-weller-2969a6163/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:your-email@example.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>William Weller · Electronic &amp; Electrical Engineer</p>
+  </footer>
+</body>
+</html>

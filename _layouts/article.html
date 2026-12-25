@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 200 | plus: 1 -%}
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta">
+    {%- if page.collection == "posts" %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> · {% endif -%}
+    {%- if page.updated %}Updated {{ page.updated | date: "%-d %B %Y" }} · {% endif -%}
+    {{ mins }} min read ·
+    <a href="https://github.com/{{ site.repository }}/edit/{{ site.branch }}/{{ page.relative_path }}">Edit on GitHub</a>
+  </p>
+  <nav class="toc" aria-label="Contents" hidden></nav>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

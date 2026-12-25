@@ -1,0 +1,23 @@
+{%- comment -%} Builds the topic list from the folders inside _notes/ {%- endcomment -%}
+{%- assign slugs = "" -%}
+{%- for n in site.notes -%}
+  {%- assign parts = n.relative_path | split: "/" -%}
+  {%- if parts.size > 2 -%}{%- assign s = parts[1] -%}{%- else -%}{%- assign s = "general" -%}{%- endif -%}
+  {%- assign slugs = slugs | append: s | append: "|" -%}
+{%- endfor -%}
+{%- assign slugs = slugs | split: "|" | uniq | sort -%}
+{%- assign sorted = site.notes | sort: "title" -%}
+{%- for slug in slugs %}
+<details class="topic"{% if include.open or page.relative_path contains slug %} open{% endif %}>
+  <summary>{% include topic.html slug=slug %}</summary>
+  <ul>
+  {%- for n in sorted -%}
+    {%- assign parts = n.relative_path | split: "/" -%}
+    {%- if parts.size > 2 -%}{%- assign s = parts[1] -%}{%- else -%}{%- assign s = "general" -%}{%- endif -%}
+    {%- if s == slug %}
+    <li><a href="{{ n.url | relative_url }}"{% if n.url == page.url %} aria-current="page"{% endif %}>{{ n.title | escape }}</a>{% if include.open and n.description %}<span>{{ n.description | escape }}</span>{% endif %}</li>
+    {%- endif -%}
+  {%- endfor %}
+  </ul>
+</details>
+{%- endfor %}

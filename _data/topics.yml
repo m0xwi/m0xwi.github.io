@@ -1,0 +1,6 @@
+# Optional. A folder in _notes/ shows up by itself, named after the folder
+# ("power-electronics" becomes "Power electronics"). Add a line here only
+# when you want a different display name.
+rf-antennas: RF & Antennas
+dsp: Digital Signal Processing
+thz: Terahertz

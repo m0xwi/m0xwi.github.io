@@ -1,0 +1,2 @@
+{%- assign words = include.slug | replace: "-", " " | replace: "_", " " | capitalize -%}
+{{- site.data.topics[include.slug] | default: words | escape -}}

@@ -1,5 +1,4 @@
-main:
-  - title: "Portfolio"
-    url: /portfolio/
-  - title: "CV"
-    url: /cv/
+- { title: Home, url: /, section: home }
+- { title: Posts, url: /posts/, section: posts }
+- { title: Portfolio, url: /portfolio/, section: portfolio }
+- { title: Notes, url: /notes/, section: notes }

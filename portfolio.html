@@ -1,0 +1,40 @@
+---
+layout: page
+title: Portfolio
+heading: Projects & Portfolio
+section: portfolio
+permalink: /portfolio/
+---
+{%- assign projects = site.projects | sort: "order" %}
+{%- for p in projects %}
+<article class="project">
+  <h2>{{ p.title | escape }}</h2>
+  {%- if p.image %}
+  <img src="{{ p.image | relative_url | replace: ' ', '%20' }}" alt="{{ p.image_alt | escape }}" loading="lazy">
+  {%- endif %}
+  {{ p.content }}
+  <p class="meta">{{ p.tags | join: " · " }}</p>
+  {%- if p.links %}
+  <p class="links">{% for l in p.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a> {% endfor %}</p>
+  {%- endif %}
+</article>
+{%- endfor %}
+
+<h2 class="rule">Experience and education</h2>
+<dl class="cv">
+  <dt>2026 – present</dt><dd><strong>Technical Studentship, CERN</strong>Low-level RF and control systems</dd>
+  <dt>2026</dt><dd><strong>Research Internship, University of Leeds / Henry Royce Institute</strong>Active optics control for ultrafast terahertz measurements</dd>
+  <dt>Expected 2026</dt><dd><strong>MEng Electronic and Electrical Engineering, University of Leeds</strong>With industrial placement year</dd>
+</dl>
+
+<h2 class="rule">Skills and tools</h2>
+<dl class="cv">
+  <dt>RF and antennas</dt><dd>Microstrip, antenna arrays, VNA measurements, S-parameters</dd>
+  <dt>Simulation</dt><dd>CST Studio, AWR Microwave, LTspice</dd>
+  <dt>Electronics</dt><dd>KiCad, power electronics, analogue filters, mixers</dd>
+  <dt>Control and DSP</dt><dd>Closed-loop control, Python instrumentation, FPGA interest</dd>
+  <dt>Programming</dt><dd>Python, Rust (embedded and space), LaTeX</dd>
+  <dt>Other</dt><dd>Amateur radio (M0XWI), Git, technical writing</dd>
+</dl>
+
+<p>Open to opportunities in RF engineering, instrumentation and related fields: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
